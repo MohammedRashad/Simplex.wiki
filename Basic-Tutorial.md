@@ -2,38 +2,38 @@ This tutorial Explains the basic functionalities of Simplex.<br/>
 The language supports I/O in stdin , lists, functions, basic arithmetic,<br/>
 comments, lambda expressions, if statements, case statements, select statements<br/>
 
-**Printing :**
+**- Printing :**
 
 `(print "Hello World")`
 
-**Input :**
+**- Input :**
 
 `(scan "x")`
 
-**Arithmetic :**
+**- Arithmetic :**
 
 `(+ 3 4 5 6 7) == 25` <br/>
 `(- 3 2) == 1`<br/>
 `(* 3 4) == 12` <br/>
 `(/ 12 6) == 2`<br/>
 
-**Variables :**
+**- Variables :**
 
 `(define [a] 100)` 
 
-**Lists :**
+**- Lists :**
 
 `(define [w] [1 2 3 4 5 6])`
 
-**Functions :**
+**- Functions :**
 
 `(fun [add x y] [+ x y])`
 
-**Comments:**
+**- Comments:**
 
 `# This is a comment`
 
-**Conditonal Statements :**
+**- Conditonal Statements :**
 
 `# If Statement`  <br/>
 `if (<condition>) ` <br/>
