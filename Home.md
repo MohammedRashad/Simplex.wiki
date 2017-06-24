@@ -13,7 +13,7 @@ Simplex is a Lisp-based programming language (lisp-diaclet or lisp-variant), bui
 
 The motivation behind it was to push my limits in programming and in **C** especially, also as a part of my learning process to explore computer science and as a personal challenge.
 
-### Main Features 
+## Main Features 
 
 - Functional
 - Turing-Complete
@@ -25,7 +25,7 @@ The motivation behind it was to push my limits in programming and in **C** espec
 - Implemented in C
 
 
-### What's working right now ?
+## What's working right now ?
 
 - Variables
 - Scopes
@@ -47,11 +47,11 @@ The motivation behind it was to push my limits in programming and in **C** espec
 - Select Statements
 - List operations
 
-### Known bugs 
+## Known bugs 
 
 - unknown error when loading files (doesn't affect execution)
 
-### Going Further 
+## Going Further 
 
 You can check these guides and tutorials for more understanding about simplex (WIP).
 
@@ -63,3 +63,9 @@ You can check these guides and tutorials for more understanding about simplex (W
 - Syntax Altering
 - Lambda Expressions 
 - Miscellaneous
+
+## Contribution and Error Reporting
+
+For contribution I encourage forking the project and making pull requests with any kind of Improvements.<br/>
+For any error reporting please open an issue.
+
