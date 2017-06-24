@@ -1,4 +1,6 @@
-This tutorial Explains the basic functionalities of Simplex
+This tutorial Explains the basic functionalities of Simplex.<br/>
+The language supports I/O in stdin , lists, functions, basic arithmetic,<br/>
+comments, lambda expressions, if statements, case statements, select statements<br/>
 
 **Printing :**
 
