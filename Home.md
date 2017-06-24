@@ -66,6 +66,6 @@ You can check these guides and tutorials for more understanding about simplex (W
 
 ## Contribution and Error Reporting
 
-For contribution I encourage forking the project and making pull requests with any kind of Improvements.<br/>
+For contribution I encourage forking & pull requests with any kind of Improvements.<br/>
 For any error reporting please open an issue.
 
