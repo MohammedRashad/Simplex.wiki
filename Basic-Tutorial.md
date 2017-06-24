@@ -4,54 +4,50 @@ comments, lambda expressions, if statements, case statements, select statements<
 
 **- Printing :**
 
-`(print "Hello World")`
+    (print "Hello World")
 
 **- Input :**
 
-`(scan "x")`
+    (scan "x")
 
 **- Arithmetic :**
 
-`(+ 3 4 5 6 7) == 25` <br/>
-`(- 3 2) == 1`<br/>
-`(* 3 4) == 12` <br/>
-`(/ 12 6) == 2`<br/>
+    (+ 3 4 5 6 7) == 25
+    (- 3 2) == 1
+    (* 3 4) == 12
+    (/ 12 6) == 2
 
 **- Variables :**
 
-`(define [a] 100)` 
+    (define [a] 100)
 
 **- Lists :**
 
-`(define [w] [1 2 3 4 5 6])`
+    (define [w] [1 2 3 4 5 6])
 
 **- Functions :**
 
-`(fun [add x y] [+ x y])`
+    (fun [add x y] [+ x y])
 
 **- Comments:**
 
-`# This is a comment`
+    # This is a comment
 
 **- Conditonal Statements :**
 
-`# If Statement`  <br/>
-`if (<condition>) ` <br/>
-`    [<condition true>]`  <br/>
-`    [<condition true>]`  <br/>
+    # If Statement
+    if (<condition>)
+        [<condition true>]
+        [<condition fasle>]
 
-`# Select Statement`  <br/>
-`select`<br/>
-`    [ (<case>) <do stuff> ] `<br/>
-`    [ (<other case>) <do other stuff> ] `<br/>
-`    [ otherwise (<do other other stuff>) ]` <br/>
+    # Select Statement
+    select
+        [ (<case>) <do stuff> ] 
+        [ (<other case>) <do other stuff> ]
+        [ otherwise (<do other other stuff>) ]
 
-`# Case Statement `<br/>
-` case x` <br/>
-`    [0 "Monday"] ` <br/>
-`    [1 "Tuesday"]  `<br/>
-`    [2 "Wednesday"] `<br/>
-`    [3 "Thursday"] `<br/>
-`    [4 "Friday"]` <br/>
-`    [5 "Saturday"]` <br/>
-`    [6 "Sunday"]"]` <br/>
+    # Case Statement
+    case x
+        [0 "stuff"]
+        [1 "other stuff"]
+        [2 "more stuff"]
