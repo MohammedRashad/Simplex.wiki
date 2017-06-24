@@ -10,9 +10,9 @@ This tutorial Explains the basic functionalities of Simplex
 
 **Arithmetic :**
 
-`(+ 3 4 5 6 7) == 25
- (- 3 2) == 1
- (* 3 4) == 12
+`(+ 3 4 5 6 7) == 25 <br/>
+ (- 3 2) == 1  <br/>
+ (* 3 4) == 12  <br/>
  (/ 12 6) == 2`
 
 **Variables :**
@@ -29,28 +29,28 @@ This tutorial Explains the basic functionalities of Simplex
 
 **Comments:**
 
-`# This is a comment
- # Multiline comment`
+`# This is a comment  <br/>
+ # Multiline comment`  <br/>
 
 **Conditonal Statements :**
 
-`# If Statement 
- if (<condition>)
-     [<condition true>]
-     [<condition true>]`
+`# If Statement  <br/>
+ if (<condition>)  <br/>
+     [<condition true>]  <br/>
+     [<condition true>]`  <br/>
 
-`# Select Statement
- select
-     [ (<case>) <do stuff> ]
-     [ (<other case>) <do other stuff> ]
-     [ otherwise (<do other other stuff>) ]`
+`# Select Statement  <br/>
+ select <br/>
+     [ (<case>) <do stuff> ] <br/>
+     [ (<other case>) <do other stuff> ] <br/>
+     [ otherwise (<do other other stuff>) ]` <br/>
 
-`# Case Statement
- case x
-     [0 "Monday"]
-     [1 "Tuesday"]
-     [2 "Wednesday"]
-     [3 "Thursday"]
-     [4 "Friday"]
-     [5 "Saturday"]
-     [6 "Sunday"]"]`
+`# Case Statement <br/>
+ case x <br/>
+     [0 "Monday"]  <br/>
+     [1 "Tuesday"]  <br/>
+     [2 "Wednesday"] <br/>
+     [3 "Thursday"] <br/>
+     [4 "Friday"] <br/>
+     [5 "Saturday"] <br/>
+     [6 "Sunday"]"]` <br/>
