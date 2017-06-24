@@ -57,7 +57,7 @@ You can check these guides and tutorials for more understanding about simplex (W
 
 - Basic Tutorial
 - Simplex Syntax
-- Functions
+- Simplex Functions
 - Standard Library Docs
 - All Kinds of Operations
 - Syntax Altering
