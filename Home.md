@@ -1,6 +1,6 @@
 Here is all the documentation about Simplex programming language and related stuff.
 
-[Get Simplex Here](https://github.com/MohammedRashad/Simplex/releases)
+**[Get Simplex Here](https://github.com/MohammedRashad/Simplex/releases)**
 
 ### What's simplex ?
 
