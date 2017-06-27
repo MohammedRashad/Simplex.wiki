@@ -52,6 +52,7 @@ The motivation behind it was to push my limits in programming and in **C** espec
 ## Known bugs 
 
 - unknown error when loading files (doesn't affect execution)
+- local scope definition doesn't work well yet
 
 ## Going Further 
 
