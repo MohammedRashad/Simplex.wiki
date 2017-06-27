@@ -1,5 +1,7 @@
 Here is all the documentation about Simplex programming language and related stuff.
 
+[Get Simplex Here](https://github.com/MohammedRashad/Simplex/releases)
+
 ### What's simplex ?
 
 Simplex is simple programming language. Inspired by Lisp, Python, Fortran and BASIC.<br/>
